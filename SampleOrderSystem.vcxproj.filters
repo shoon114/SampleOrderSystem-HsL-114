@@ -55,6 +55,9 @@
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp">
       <Filter>Persistence</Filter>
     </ClCompile>
+    <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp">
+      <Filter>Persistence</Filter>
+    </ClCompile>
     <ClCompile Include="src\View\ConsoleView.cpp">
       <Filter>View</Filter>
     </ClCompile>

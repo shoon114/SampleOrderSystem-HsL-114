@@ -160,6 +160,7 @@
     <ClCompile Include="src\Common\CommonTest.cpp" />
     <ClCompile Include="src\View\ConsoleView.cpp" />
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp" />
+    <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
