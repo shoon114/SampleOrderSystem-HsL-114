@@ -49,6 +49,9 @@
     <ClCompile Include="src\Common\Common.cpp">
       <Filter>Common</Filter>
     </ClCompile>
+    <ClCompile Include="src\Common\CommonTest.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp">
       <Filter>Persistence</Filter>
     </ClCompile>
