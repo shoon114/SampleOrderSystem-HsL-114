@@ -24,7 +24,8 @@ class OrderModel {
 public:
     explicit OrderModel(std::shared_ptr<persistence::IRecordRepository> repository);
 
-    // RESERVED 상태로 신규 주문 생성, 주문번호는 내부에서 채번(common::IdGenerator).
+    // RESERVED 상태로 신규 주문 생성. 저장소에 영속화된 기존 주문번호 목록을 조회한 뒤
+    // common::IdGenerator::nextOrderId(now, existingOrderIds)로 채번하여, 재실행 후에도 중복되지 않도록 한다.
     common::OrderId createOrder(const common::SampleId& sampleId,
                                  const std::string& customerName,
                                  int quantity);

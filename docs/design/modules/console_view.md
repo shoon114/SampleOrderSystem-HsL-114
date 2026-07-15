@@ -13,6 +13,10 @@ namespace view {
 
 class ConsoleView {
 public:
+    // 생성 시 콘솔 입출력 코드페이지를 UTF-8(65001)로 설정한다.
+    // (SetConsoleOutputCP(CP_UTF8), SetConsoleCP(CP_UTF8)) 한글 메뉴/시료명 등을 깨짐 없이 표시하기 위함.
+    ConsoleView();
+
     // 일반 메시지 출력.
     void showMessage(const std::string& message);
 
@@ -38,4 +42,5 @@ public:
 
 ## Module Dependency
 
-- 없음. C++ 표준 라이브러리(`<iostream>` 등)만 사용하며, Controller/Model/Common 어디에도 의존하지 않는다.
+- 없음. Controller/Model/Common 어디에도 의존하지 않는다.
+- C++ 표준 라이브러리(`<iostream>` 등)와, 콘솔 코드페이지 설정을 위한 Windows API(`<Windows.h>`의 `SetConsoleOutputCP`/`SetConsoleCP`)를 사용한다. 소스 파일은 UTF-8로 저장한다.
