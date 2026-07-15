@@ -35,9 +35,6 @@
   <ItemGroup>
     <None Include="packages.config" />
     <None Include="vcpkg.json" />
-    <None Include="src\Common\.gitkeep">
-      <Filter>Common</Filter>
-    </None>
     <None Include="src\Persistence\.gitkeep">
       <Filter>Persistence</Filter>
     </None>
@@ -55,5 +52,13 @@
     <ClCompile Include="src\Application\main.cpp">
       <Filter>Application</Filter>
     </ClCompile>
+    <ClCompile Include="src\Common\Common.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Common\Common.h">
+      <Filter>Common</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
