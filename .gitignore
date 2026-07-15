@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.vcxproj.user
+
+# Secrets / local config
+.mcp.json
+.claude/settings.local.json
