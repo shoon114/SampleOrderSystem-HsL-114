@@ -166,6 +166,7 @@
     <ClCompile Include="src\View\ConsoleViewTest.cpp" />
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp" />
     <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp" />
+    <ClCompile Include="src\Model\SampleModel.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
@@ -173,9 +174,9 @@
     <ClInclude Include="src\Persistence\RecordTypes.h" />
     <ClInclude Include="src\Persistence\IRecordRepository.h" />
     <ClInclude Include="src\Persistence\JsonFileRepository.h" />
+    <ClInclude Include="src\Model\SampleModel.h" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="src\Model\.gitkeep" />
     <None Include="src\Controller\.gitkeep" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
