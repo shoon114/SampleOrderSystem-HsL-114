@@ -64,6 +64,9 @@
     <ClCompile Include="src\Model\SampleModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
+    <ClCompile Include="src\Model\SampleModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
     <ClCompile Include="src\Model\OrderModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
