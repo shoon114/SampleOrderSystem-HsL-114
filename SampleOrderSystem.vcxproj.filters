@@ -64,6 +64,9 @@
     <ClCompile Include="src\Model\SampleModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
+    <ClCompile Include="src\Model\OrderModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
@@ -82,6 +85,9 @@
       <Filter>View</Filter>
     </ClInclude>
     <ClInclude Include="src\Model\SampleModel.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Model\OrderModel.h">
       <Filter>Model</Filter>
     </ClInclude>
   </ItemGroup>
