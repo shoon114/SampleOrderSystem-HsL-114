@@ -47,17 +47,6 @@ protected:
     std::streambuf* originalCoutBuf_ = nullptr;
 };
 
-// haystack 안에 needle이 등장하는 횟수(겹치지 않게)를 센다.
-int countOccurrences(const std::string& haystack, const std::string& needle) {
-    int count = 0;
-    std::size_t pos = 0;
-    while ((pos = haystack.find(needle, pos)) != std::string::npos) {
-        ++count;
-        pos += needle.size();
-    }
-    return count;
-}
-
 // 생성자는 콘솔 코드페이지 설정(Win32 API 호출)만 수행하며 예외 없이 완료되어야 한다.
 TEST_F(ConsoleViewTest, ConstructorDoesNotThrow) {
     EXPECT_NO_THROW(ConsoleView anotherView);
@@ -141,9 +130,7 @@ TEST_F(ConsoleViewTest, PromptMenuSelection_ValidSelection_ReturnsImmediately) {
 }
 
 // promptMenuSelection: 숫자가 아닌 입력은 재입력을 요구하고, 이후 정상 입력 시 반환한다.
-// 재입력 시 메뉴(title/항목)를 다시 출력하므로, title이 두 번 출력되었는지로 재시도 여부를 검증한다.
-// (참고: ConsoleView.cpp가 UTF-8 BOM 없이 저장되어 있어, 재입력 안내 문구 자체의 정확한 바이트를
-//  비교하는 것은 MSVC의 소스 인코딩 휴리스틱에 따라 불안정할 수 있어 title 반복 횟수로 검증한다.)
+// 재입력 시 메뉴(title/항목)와 안내 문구를 다시 출력하므로, 전체 출력 문자열을 정확히 검증한다.
 TEST_F(ConsoleViewTest, PromptMenuSelection_NonNumericInput_RetriesThenReturnsValid) {
     redirectInput("abc\n1\n");
     std::vector<std::string> items = {"등록", "조회"};
@@ -151,7 +138,16 @@ TEST_F(ConsoleViewTest, PromptMenuSelection_NonNumericInput_RetriesThenReturnsVa
     int selection = view_.promptMenuSelection("하위 메뉴", items);
 
     EXPECT_EQ(selection, 1);
-    EXPECT_EQ(countOccurrences(capturedOutput(), "하위 메뉴"), 2);
+    std::string expected =
+        "하위 메뉴\n"
+        "  1. 등록\n"
+        "  2. 조회\n"
+        "선택> 잘못된 입력입니다. 다시 선택해주세요.\n"
+        "하위 메뉴\n"
+        "  1. 등록\n"
+        "  2. 조회\n"
+        "선택> ";
+    EXPECT_EQ(capturedOutput(), expected);
 }
 
 // promptMenuSelection: 목록 범위를 벗어난 번호는 재입력을 요구한다.
@@ -202,14 +198,17 @@ TEST_F(ConsoleViewTest, PromptInt_ValidNumber_ReturnsInt) {
 }
 
 // promptInt: 숫자가 아닌 입력은 재입력을 요구하고, 이후 정상 입력 시 반환한다.
-// (label이 두 번 출력되었는지로 재시도 여부를 검증. 인코딩 관련 주의사항은 위 promptMenuSelection TC 참고.)
+// 재입력 시 label과 안내 문구를 다시 출력하므로, 전체 출력 문자열을 정확히 검증한다.
 TEST_F(ConsoleViewTest, PromptInt_NonNumericInput_RetriesThenReturnsValid) {
     redirectInput("abc\n7\n");
 
     int value = view_.promptInt("수량");
 
     EXPECT_EQ(value, 7);
-    EXPECT_EQ(countOccurrences(capturedOutput(), "수량"), 2);
+    std::string expected =
+        "수량> 숫자를 입력해주세요.\n"
+        "수량> ";
+    EXPECT_EQ(capturedOutput(), expected);
 }
 
 // promptInt: 숫자 뒤에 불필요한 문자가 붙은 입력(예: "12abc")은 거부된다.
@@ -257,15 +256,18 @@ TEST_F(ConsoleViewTest, PromptConfirm_LowercaseN_ReturnsFalse) {
 }
 
 // promptConfirm: Y/N 이외의 입력은 재입력을 요구하고, 이후 정상 입력 시 반환한다.
-// (message가 세 번(잘못된 입력 2회 + 최초 1회) 출력되었는지로 재시도 여부를 검증.
-//  인코딩 관련 주의사항은 위 promptMenuSelection TC 참고.)
+// 재입력 시 message와 안내 문구를 다시 출력하므로, 전체 출력 문자열을 정확히 검증한다.
 TEST_F(ConsoleViewTest, PromptConfirm_InvalidInput_RetriesThenReturnsValid) {
     redirectInput("maybe\n\nY\n");
 
     bool result = view_.promptConfirm("계속하시겠습니까?");
 
     EXPECT_TRUE(result);
-    EXPECT_EQ(countOccurrences(capturedOutput(), "계속하시겠습니까?"), 3);
+    std::string expected =
+        "계속하시겠습니까? [Y]/[N]> Y 또는 N을 입력해주세요.\n"
+        "계속하시겠습니까? [Y]/[N]> Y 또는 N을 입력해주세요.\n"
+        "계속하시겠습니까? [Y]/[N]> ";
+    EXPECT_EQ(capturedOutput(), expected);
 }
 
 }  // namespace
