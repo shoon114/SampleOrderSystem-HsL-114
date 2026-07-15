@@ -157,12 +157,15 @@
   <ItemGroup>
     <ClCompile Include="src\Application\main.cpp" />
     <ClCompile Include="src\Common\Common.cpp" />
+    <ClCompile Include="src\Persistence\JsonFileRepository.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
+    <ClInclude Include="src\Persistence\RecordTypes.h" />
+    <ClInclude Include="src\Persistence\IRecordRepository.h" />
+    <ClInclude Include="src\Persistence\JsonFileRepository.h" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="src\Persistence\.gitkeep" />
     <None Include="src\Model\.gitkeep" />
     <None Include="src\View\.gitkeep" />
     <None Include="src\Controller\.gitkeep" />

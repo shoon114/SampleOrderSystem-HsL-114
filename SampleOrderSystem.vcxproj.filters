@@ -35,9 +35,6 @@
   <ItemGroup>
     <None Include="packages.config" />
     <None Include="vcpkg.json" />
-    <None Include="src\Persistence\.gitkeep">
-      <Filter>Persistence</Filter>
-    </None>
     <None Include="src\Model\.gitkeep">
       <Filter>Model</Filter>
     </None>
@@ -55,10 +52,22 @@
     <ClCompile Include="src\Common\Common.cpp">
       <Filter>Common</Filter>
     </ClCompile>
+    <ClCompile Include="src\Persistence\JsonFileRepository.cpp">
+      <Filter>Persistence</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
       <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\RecordTypes.h">
+      <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\IRecordRepository.h">
+      <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\JsonFileRepository.h">
+      <Filter>Persistence</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
