@@ -14,3 +14,6 @@ x86/
 # Secrets / local config
 .mcp.json
 .claude/settings.local.json
+
+# NuGet packages (restored via packages.config)
+packages/
