@@ -159,6 +159,9 @@
     <ClCompile Include="src\Common\Common.cpp" />
     <ClCompile Include="src\Common\CommonTest.cpp" />
     <ClCompile Include="src\View\ConsoleView.cpp" />
+    <ClCompile Include="src\View\ConsoleViewTest.cpp">
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp" />
     <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp" />
   </ItemGroup>

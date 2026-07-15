@@ -61,6 +61,9 @@
     <ClCompile Include="src\View\ConsoleView.cpp">
       <Filter>View</Filter>
     </ClCompile>
+    <ClCompile Include="src\View\ConsoleViewTest.cpp">
+      <Filter>View</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
