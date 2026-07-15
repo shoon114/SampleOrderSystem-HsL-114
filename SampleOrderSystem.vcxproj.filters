@@ -111,5 +111,8 @@
     <ClInclude Include="src\Controller\ShipmentController.h">
       <Filter>Controller</Filter>
     </ClInclude>
+    <ClInclude Include="src\Controller\ApprovalController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

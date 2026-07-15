@@ -175,6 +175,7 @@
     <ClCompile Include="src\Controller\OrderController.cpp" />
     <ClCompile Include="src\Controller\MonitoringController.cpp" />
     <ClCompile Include="src\Controller\ShipmentController.cpp" />
+    <ClCompile Include="src\Controller\ApprovalController.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
@@ -188,6 +189,7 @@
     <ClInclude Include="src\Controller\OrderController.h" />
     <ClInclude Include="src\Controller\MonitoringController.h" />
     <ClInclude Include="src\Controller\ShipmentController.h" />
+    <ClInclude Include="src\Controller\ApprovalController.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
