@@ -33,3 +33,4 @@ MVC (Model-View-Controller) 패턴을 따른다. Model/View/Controller 각각에
 ## 요구사항 문서
 
 - Top Level: [docs/requirement/top_requirement.md](docs/requirement/top_requirement.md)
+- Constraint: [docs/requirement/constraints.md](docs/requirement/constraints.md)
