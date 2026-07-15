@@ -5,7 +5,18 @@
 
 #include <iostream>
 
-int main() {
+#ifdef _DEBUG
+#include <gmock/gmock.h>
+#include <gtest/gtest.h>
+#endif
+
+int main(int argc, char** argv) {
+#ifdef _DEBUG
+    // DEBUG build: GTest/GMock Unit Test 실행 (docs/rule/test.md).
+    ::testing::InitGoogleMock(&argc, argv);
+    return RUN_ALL_TESTS();
+#else
     std::cout << "Hello, SampleOrderSystem" << std::endl;
     return 0;
+#endif
 }
