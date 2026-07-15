@@ -17,3 +17,6 @@ x86/
 
 # NuGet packages (restored via packages.config)
 packages/
+
+# vcpkg manifest-mode restored packages
+vcpkg_installed/
