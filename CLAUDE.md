@@ -12,6 +12,10 @@
 - 빌드/개발 환경: Visual Studio (vcxproj 기반), Windows
 - 프로젝트 형태: Console Application (Win32 / x64, Debug / Release 구성)
 
+## 핵심 아키텍처
+
+MVC (Model-View-Controller) 패턴을 따른다. Model/View/Controller 각각에 대한 상세 명세는 요구 공학 단계(module level)에서 구체적으로 정의한다.
+
 ## 프로젝트 구조
 
 - `SampleOrderSystem.slnx` : Visual Studio 솔루션 파일
