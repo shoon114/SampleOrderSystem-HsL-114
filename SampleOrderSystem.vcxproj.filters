@@ -40,6 +40,9 @@
     <ClCompile Include="src\Application\main.cpp">
       <Filter>Application</Filter>
     </ClCompile>
+    <ClCompile Include="src\Application\Application.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
     <ClCompile Include="src\Common\Common.cpp">
       <Filter>Common</Filter>
     </ClCompile>
@@ -117,6 +120,9 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Application\Application.h">
+      <Filter>Application</Filter>
+    </ClInclude>
     <ClInclude Include="src\Common\Common.h">
       <Filter>Common</Filter>
     </ClInclude>

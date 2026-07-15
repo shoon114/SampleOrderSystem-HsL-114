@@ -20,3 +20,6 @@ packages/
 
 # vcpkg manifest-mode restored packages
 vcpkg_installed/
+
+# 실행 시 생성되는 데이터 파일 (JsonFileRepository 산출물)
+/data/

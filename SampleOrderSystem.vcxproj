@@ -160,6 +160,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Application\main.cpp" />
+    <ClCompile Include="src\Application\Application.cpp" />
     <ClCompile Include="src\Common\Common.cpp" />
     <ClCompile Include="src\Common\CommonTest.cpp" />
     <ClCompile Include="src\View\ConsoleView.cpp" />
@@ -187,6 +188,7 @@
     <ClCompile Include="src\Controller\IntegrationScenarioTest.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="src\Application\Application.h" />
     <ClInclude Include="src\Common\Common.h" />
     <ClInclude Include="src\View\ConsoleView.h" />
     <ClInclude Include="src\Persistence\RecordTypes.h" />
