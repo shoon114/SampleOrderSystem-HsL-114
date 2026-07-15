@@ -13,6 +13,9 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{A1D1F1A0-0001-4A00-9A00-000000000001}</UniqueIdentifier>
+    </Filter>
     <Filter Include="Common">
       <UniqueIdentifier>{A1D1F1A0-0002-4A00-9A00-000000000002}</UniqueIdentifier>
     </Filter>
@@ -47,5 +50,10 @@
     <None Include="src\Controller\.gitkeep">
       <Filter>Controller</Filter>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Application\main.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
