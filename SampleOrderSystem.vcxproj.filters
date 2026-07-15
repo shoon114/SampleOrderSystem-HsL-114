@@ -35,9 +35,6 @@
   <ItemGroup>
     <None Include="packages.config" />
     <None Include="vcpkg.json" />
-    <None Include="src\Controller\.gitkeep">
-      <Filter>Controller</Filter>
-    </None>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Application\main.cpp">
@@ -104,6 +101,9 @@
     </ClInclude>
     <ClInclude Include="src\Model\ProductionModel.h">
       <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\OrderController.h">
+      <Filter>Controller</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -172,6 +172,7 @@
     <ClCompile Include="src\Model\OrderModelTest.cpp" />
     <ClCompile Include="src\Model\ProductionModel.cpp" />
     <ClCompile Include="src\Model\ProductionModelTest.cpp" />
+    <ClCompile Include="src\Controller\OrderController.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
@@ -182,9 +183,7 @@
     <ClInclude Include="src\Model\SampleModel.h" />
     <ClInclude Include="src\Model\OrderModel.h" />
     <ClInclude Include="src\Model\ProductionModel.h" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="src\Controller\.gitkeep" />
+    <ClInclude Include="src\Controller\OrderController.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
