@@ -169,6 +169,7 @@
     <ClCompile Include="src\Model\SampleModel.cpp" />
     <ClCompile Include="src\Model\SampleModelTest.cpp" />
     <ClCompile Include="src\Model\OrderModel.cpp" />
+    <ClCompile Include="src\Model\OrderModelTest.cpp" />
     <ClCompile Include="src\Model\ProductionModel.cpp" />
   </ItemGroup>
   <ItemGroup>

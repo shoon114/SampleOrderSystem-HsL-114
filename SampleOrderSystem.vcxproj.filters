@@ -70,6 +70,9 @@
     <ClCompile Include="src\Model\OrderModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
+    <ClCompile Include="src\Model\OrderModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
     <ClCompile Include="src\Model\ProductionModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
