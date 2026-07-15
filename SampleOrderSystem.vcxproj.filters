@@ -38,9 +38,6 @@
     <None Include="src\Model\.gitkeep">
       <Filter>Model</Filter>
     </None>
-    <None Include="src\View\.gitkeep">
-      <Filter>View</Filter>
-    </None>
     <None Include="src\Controller\.gitkeep">
       <Filter>Controller</Filter>
     </None>
@@ -55,6 +52,9 @@
     <ClCompile Include="src\Persistence\JsonFileRepository.cpp">
       <Filter>Persistence</Filter>
     </ClCompile>
+    <ClCompile Include="src\View\ConsoleView.cpp">
+      <Filter>View</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
@@ -68,6 +68,9 @@
     </ClInclude>
     <ClInclude Include="src\Persistence\JsonFileRepository.h">
       <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\View\ConsoleView.h">
+      <Filter>View</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
