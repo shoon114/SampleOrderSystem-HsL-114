@@ -168,6 +168,7 @@
     <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp" />
     <ClCompile Include="src\Model\SampleModel.cpp" />
     <ClCompile Include="src\Model\OrderModel.cpp" />
+    <ClCompile Include="src\Model\ProductionModel.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
@@ -177,6 +178,7 @@
     <ClInclude Include="src\Persistence\JsonFileRepository.h" />
     <ClInclude Include="src\Model\SampleModel.h" />
     <ClInclude Include="src\Model\OrderModel.h" />
+    <ClInclude Include="src\Model\ProductionModel.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="src\Controller\.gitkeep" />
