@@ -182,6 +182,7 @@
     <ClCompile Include="src\Controller\OrderControllerTest.cpp" />
     <ClCompile Include="src\Controller\ShipmentControllerTest.cpp" />
     <ClCompile Include="src\Controller\MonitoringControllerTest.cpp" />
+    <ClCompile Include="src\Controller\ApprovalControllerTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
