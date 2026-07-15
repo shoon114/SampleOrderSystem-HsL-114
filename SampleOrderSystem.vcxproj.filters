@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <Filter Include="소스 파일">
@@ -13,5 +13,157 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{A1D1F1A0-0001-4A00-9A00-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{A1D1F1A0-0002-4A00-9A00-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Persistence">
+      <UniqueIdentifier>{A1D1F1A0-0003-4A00-9A00-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Model">
+      <UniqueIdentifier>{A1D1F1A0-0004-4A00-9A00-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="View">
+      <UniqueIdentifier>{A1D1F1A0-0005-4A00-9A00-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controller">
+      <UniqueIdentifier>{A1D1F1A0-0006-4A00-9A00-000000000006}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="vcpkg.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Application\main.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Application.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Common\Common.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Common\CommonTest.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Persistence\JsonFileRepository.cpp">
+      <Filter>Persistence</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Persistence\JsonFileRepositoryTest.cpp">
+      <Filter>Persistence</Filter>
+    </ClCompile>
+    <ClCompile Include="src\View\ConsoleView.cpp">
+      <Filter>View</Filter>
+    </ClCompile>
+    <ClCompile Include="src\View\ConsoleViewTest.cpp">
+      <Filter>View</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\SampleModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\SampleModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\OrderModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\OrderModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\ProductionModel.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Model\ProductionModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\OrderController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\MonitoringController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ShipmentController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ApprovalController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\SampleController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ProductionController.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\SampleControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\OrderControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ShipmentControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\MonitoringControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ApprovalControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\ProductionControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Controller\IntegrationScenarioTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Application\Application.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Common\Common.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\RecordTypes.h">
+      <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\IRecordRepository.h">
+      <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Persistence\JsonFileRepository.h">
+      <Filter>Persistence</Filter>
+    </ClInclude>
+    <ClInclude Include="src\View\ConsoleView.h">
+      <Filter>View</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Model\SampleModel.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Model\OrderModel.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Model\ProductionModel.h">
+      <Filter>Model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\OrderController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\MonitoringController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\ShipmentController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\ApprovalController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\SampleController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Controller\ProductionController.h">
+      <Filter>Controller</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
