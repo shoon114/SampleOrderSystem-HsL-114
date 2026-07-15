@@ -13,9 +13,39 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{A1D1F1A0-0002-4A00-9A00-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Persistence">
+      <UniqueIdentifier>{A1D1F1A0-0003-4A00-9A00-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Model">
+      <UniqueIdentifier>{A1D1F1A0-0004-4A00-9A00-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="View">
+      <UniqueIdentifier>{A1D1F1A0-0005-4A00-9A00-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controller">
+      <UniqueIdentifier>{A1D1F1A0-0006-4A00-9A00-000000000006}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
     <None Include="vcpkg.json" />
+    <None Include="src\Common\.gitkeep">
+      <Filter>Common</Filter>
+    </None>
+    <None Include="src\Persistence\.gitkeep">
+      <Filter>Persistence</Filter>
+    </None>
+    <None Include="src\Model\.gitkeep">
+      <Filter>Model</Filter>
+    </None>
+    <None Include="src\View\.gitkeep">
+      <Filter>View</Filter>
+    </None>
+    <None Include="src\Controller\.gitkeep">
+      <Filter>Controller</Filter>
+    </None>
   </ItemGroup>
 </Project>
