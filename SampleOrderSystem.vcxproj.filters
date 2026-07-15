@@ -109,6 +109,9 @@
     <ClCompile Include="src\Controller\ApprovalControllerTest.cpp">
       <Filter>Controller</Filter>
     </ClCompile>
+    <ClCompile Include="src\Controller\ProductionControllerTest.cpp">
+      <Filter>Controller</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
