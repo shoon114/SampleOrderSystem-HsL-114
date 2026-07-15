@@ -76,6 +76,9 @@
     <ClCompile Include="src\Model\ProductionModel.cpp">
       <Filter>Model</Filter>
     </ClCompile>
+    <ClCompile Include="src\Model\ProductionModelTest.cpp">
+      <Filter>Model</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h">
