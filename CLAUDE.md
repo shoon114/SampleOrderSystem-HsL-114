@@ -21,3 +21,7 @@
 ## 커밋 메시지 규칙
 
 커밋 메시지 규칙은 [docs/rule/commit-msg.md](docs/rule/commit-msg.md) 참고.
+
+## 개발 프로세스
+
+개발 프로세스는 [docs/rule/development.md](docs/rule/development.md) 참고.
