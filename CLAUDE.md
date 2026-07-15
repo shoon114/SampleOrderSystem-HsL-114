@@ -29,3 +29,7 @@ MVC (Model-View-Controller) 패턴을 따른다. Model/View/Controller 각각에
 ## 개발 프로세스
 
 개발 프로세스는 [docs/rule/development.md](docs/rule/development.md) 참고.
+
+## 요구사항 문서
+
+- Top Level: [docs/requirement/top_requirement.md](docs/requirement/top_requirement.md)
