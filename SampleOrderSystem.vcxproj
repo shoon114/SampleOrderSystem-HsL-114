@@ -181,6 +181,7 @@
     <ClCompile Include="src\Controller\SampleControllerTest.cpp" />
     <ClCompile Include="src\Controller\OrderControllerTest.cpp" />
     <ClCompile Include="src\Controller\ShipmentControllerTest.cpp" />
+    <ClCompile Include="src\Controller\MonitoringControllerTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\Common\Common.h" />
